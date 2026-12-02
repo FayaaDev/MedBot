@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="440" viewBox="0 0 1280 440" role="img" aria-labelledby="title description">
+  <title id="title">MedBot</title>
+  <desc id="description">Medical literature in Telegram. An illustration shows research records with a paper plane.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#0b1729"/>
+      <stop offset="1" stop-color="#102b3b"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#22c4af" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#22c4af" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1.2" fill="#8cebdc" opacity=".18"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="440" rx="24" fill="url(#background)"/>
+  <ellipse cx="989" cy="221" rx="285" ry="218" fill="url(#glow)"/>
+  <rect x="729" y="40" width="503" height="360" fill="url(#dots)"/>
+  <rect x="1" y="1" width="1278" height="438" rx="23" fill="none" stroke="#365063" stroke-width="2"/>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="72" y="76" width="209" height="34" rx="17" fill="#163746" stroke="#306067"/>
+    <circle cx="91" cy="93" r="4" fill="#72ead1"/>
+    <text x="106" y="98" fill="#99ecdb" font-size="14" font-weight="700" letter-spacing="1.8">RESEARCH TOOLS</text>
+    <text x="68" y="230" fill="#f2f9fc" font-size="116" font-weight="700" letter-spacing="-5">Med<tspan fill="#72ead1">Bot</tspan></text>
+    <text x="74" y="293" fill="#e1eef5" font-size="33" font-weight="700">Medical literature in Telegram</text>
+    <text x="74" y="343" fill="#a8c1d2" font-size="22">Scheduled digests, on-demand search, and ASReview CSVs</text>
+  </g>
+
+  <g transform="rotate(7 1027 205)">
+    <rect x="926" y="83" width="226" height="245" rx="25" fill="#143240" stroke="#356b71" stroke-width="2"/>
+    <path d="M1085 116h37m-23 14h23m-89 169h88" fill="none" stroke="#42767f" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <rect x="816" y="107" width="267" height="229" rx="25" fill="#102536" stroke="#4a8287" stroke-width="2"/>
+  <rect x="843" y="133" width="42" height="42" rx="11" fill="#184a50"/>
+  <path d="M853 155h5l4-8 5 13 4-5h5" fill="none" stroke="#92f4de" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M899 148h109m-109 13h69" fill="none" stroke="#527783" stroke-width="3" stroke-linecap="round"/>
+  <path d="M842 193h215" stroke="#29495a"/>
+
+  <g fill="none" stroke-linecap="round">
+    <path d="M847 217h9m-9 42h9m-9 42h9" stroke="#72ead1" stroke-width="4"/>
+    <path d="M871 217h122m-122 42h98m-98 42h111" stroke="#9dbbc9" stroke-width="4"/>
+    <path d="M871 229h88m-88 42h70m-70 42h68" stroke="#476875" stroke-width="3"/>
+  </g>
+  <circle cx="1093" cy="300" r="55" fill="#60e5ca" stroke="#102536" stroke-width="6"/>
+  <path d="m1068 294 49-18-12 47-15-15-10 7 3-13 24-17-29 13z" fill="#102536" stroke="#102536" stroke-width="2" stroke-linejoin="round"/>
+</svg>

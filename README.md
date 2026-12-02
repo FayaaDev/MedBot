@@ -1,6 +1,10 @@
 # MedBot
 
+![MedBot banner: medical literature in Telegram, illustrated with research records and a paper plane](docs/assets/medbot-banner.svg)
+
 MedBot is a Telegram bot for medical literature. It searches PubMed, PubMed Central (PMC), and optionally Web of Science. Subscribers can schedule digests or run one-time searches. An optional Python service turns selected references from a review article into a CSV for [ASReview](https://asreview.nl/).
+
+[Using the bot](#using-medbot) · [Local setup](#run-locally) · [Deployment](#deploy) · [Tests](#run-tests)
 
 ## Using MedBot
 
