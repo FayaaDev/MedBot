@@ -5,9 +5,9 @@
   "scripts": {
     "clear:kv": "node scripts/clear-app-kv.mjs",
     "check": "node --check src/index.js",
-    "test": "node --test",
-    "dev": "npx wrangler dev --test-scheduled",
-    "deploy": "npx wrangler deploy"
+    "test": "bun test",
+    "dev": "wrangler dev --test-scheduled",
+    "deploy": "wrangler deploy"
   },
   "devDependencies": {
     "wrangler": "^4.100.0"

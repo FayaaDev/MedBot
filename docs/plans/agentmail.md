@@ -1,5 +1,7 @@
 # AgentMail Integration Plan
 
+Design proposal only. The current Worker sends digests through Telegram.
+
 ## Goal
 
 Add daily email delivery through AgentMail alongside the existing Telegram delivery path, using the current AgentMail inbox ID and a small mailing list.

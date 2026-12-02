@@ -44,12 +44,12 @@ function listAllKeys(namespaceId) {
   let cursor;
 
   while (true) {
-    const args = ['wrangler', 'kv', 'key', 'list', '--remote', '--namespace-id', namespaceId];
+    const args = ['kv', 'key', 'list', '--remote', '--namespace-id', namespaceId];
     if (cursor) {
       args.push('--cursor', cursor);
     }
 
-    const parsed = JSON.parse(runNpx(args));
+    const parsed = JSON.parse(runWrangler(args));
     const pageKeys = Array.isArray(parsed) ? parsed : parsed.keys;
     if (!Array.isArray(pageKeys)) {
       throw new Error('Unexpected output from wrangler kv key list');
@@ -70,11 +70,11 @@ function isAppKey(key) {
 }
 
 function deleteKey(namespaceId, keyName) {
-  runNpx(['wrangler', 'kv', 'key', 'delete', '--remote', '--namespace-id', namespaceId, keyName]);
+  runWrangler(['kv', 'key', 'delete', '--remote', '--namespace-id', namespaceId, keyName]);
 }
 
-function runNpx(args) {
-  return execFileSync('npx', args, {
+function runWrangler(args) {
+  return execFileSync('bunx', ['--no-install', 'wrangler', ...args], {
     encoding: 'utf8',
     stdio: ['ignore', 'pipe', 'pipe'],
   });
